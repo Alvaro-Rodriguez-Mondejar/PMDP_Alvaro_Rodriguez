@@ -1,15 +1,4 @@
 import 'package:flutter/material.dart';
-import 'ejercicio1.dart';
-import 'ejercicio2.dart';
-import 'ejercicio3.dart';
-import 'ejercicio4.dart';
-import 'ejercicio5.dart';
-import 'ejercicio6.dart';
-import 'ejercicio7.dart';
-import 'ejercicio8.dart';
-import 'ejercicio9.dart';
-import 'ejercicio10.dart';
-import 'ejercicio11.dart';
 
 class MenuLateral extends StatelessWidget {
   const MenuLateral({super.key});
@@ -27,121 +16,91 @@ class MenuLateral extends StatelessWidget {
             title: const Text('Ejercicio 1'),
             onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(
-                MaterialPageRoute(
-                  builder: (BuildContext context) => const DatosPersonales(),
-                ),
-              );
+              Navigator.of(context).pushNamed('/ej1');
             },
           ),
           ListTile(
             title: const Text('Ejercicio 2'),
             onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(
-                MaterialPageRoute(
-                  builder: (BuildContext context) => const Perfil(),
-                ),
-              );
+              Navigator.of(context).pushNamed('/ej2');
             },
           ),
           ListTile(
             title: const Text('Ejercicio 3'),
             onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(
-                MaterialPageRoute(
-                  builder: (BuildContext context) => const Miniaturas(),
-                ),
-              );
+              Navigator.of(context).pushNamed('/ej3');
             },
           ),
           ListTile(
             title: const Text('Ejercicio 4'),
             onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(
-                MaterialPageRoute(
-                  builder: (BuildContext context) => const Iconos(),
-                ),
-              );
+              Navigator.of(context).pushNamed('/ej4');
             },
           ),
           ListTile(
             title: const Text('Ejercicio 5'),
             onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(
-                MaterialPageRoute(
-                  builder: (BuildContext context) => const Galeria(),
-                ),
-              );
+              Navigator.of(context).pushNamed('/ej5');
             },
           ),
           ListTile(
             title: const Text('Ejercicio 6'),
             onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(
-                MaterialPageRoute(
-                  builder: (BuildContext context) => const Textos(),
-                ),
-              );
+              Navigator.of(context).pushNamed('/ej6');
             },
           ),
           ListTile(
             title: const Text('Ejercicio 7'),
             onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(
-                MaterialPageRoute(
-                  builder: (BuildContext context) => const ImagenesRepetidas(),
-                ),
-              );
+              Navigator.of(context).pushNamed('/ej7');
             },
           ),
           ListTile(
             title: const Text('Ejercicio 8'),
             onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(
-                MaterialPageRoute(
-                  builder: (BuildContext context) => const DisenoResponsive(),
-                ),
-              );
+              Navigator.of(context).pushNamed('/ej8');
             },
           ),
           ListTile(
             title: const Text('Ejercicio 9'),
             onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(
-                MaterialPageRoute(
-                  builder: (BuildContext context) => const RetoHeader(),
-                ),
-              );
+              Navigator.of(context).pushNamed('/ej9');
             },
           ),
           ListTile(
             title: const Text('Ejercicio 10'),
             onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(
-                MaterialPageRoute(
-                  builder: (BuildContext context) => const Ejercicio10(),
-                ),
-              );
+              Navigator.of(context).pushNamed('/ej10');
             },
           ),
           ListTile(
             title: const Text('Ejercicio 11'),
             onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(
-                MaterialPageRoute(
-                  builder: (BuildContext context) => const Ejercicio11(),
-                ),
-              );
+              Navigator.of(context).pushNamed('/ej11');
+            },
+          ),
+          ListTile(
+            title: const Text('Ejercicio 12'),
+            onTap: () {
+              Navigator.of(context).pop();
+              Navigator.of(context).pushNamed('/ej12');
+            },
+          ),
+          ListTile(
+            title: const Text('Ejercicio 13'),
+            onTap: () {
+              Navigator.of(context).pop();
+              Navigator.of(context).pushNamed('/ej13');
             },
           ),
         ],
